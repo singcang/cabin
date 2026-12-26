@@ -1,0 +1,46 @@
+{
+ "cabin-tour-wide": {
+  "seconds": 70.06666666666666,
+  "since": "2026-12-26T21:40:00+07:00"
+ },
+ "cabin-tolls-voice": {
+  "seconds": 19.409645833333332,
+  "since": "2026-12-26T21:40:00+07:00"
+ },
+ "cabin-eta-voice": {
+  "seconds": 18.079645833333334,
+  "since": "2026-12-26T21:40:00+07:00"
+ },
+ "cabin-home-voice": {
+  "seconds": 15.5,
+  "since": "2026-12-26T21:41:00+07:00"
+ },
+ "cabin-ev-voice": {
+  "seconds": 18.679645833333332,
+  "since": "2026-12-26T21:41:00+07:00"
+ },
+ "cabin-satellite-voice": {
+  "seconds": 17.779645833333333,
+  "since": "2026-12-26T21:41:00+07:00"
+ },
+ "cabin-turns-voice": {
+  "seconds": 17.033333333333335,
+  "since": "2026-12-26T21:41:00+07:00"
+ },
+ "cabin-island-voice": {
+  "seconds": 16.879645833333335,
+  "since": "2026-12-26T21:41:00+07:00"
+ },
+ "cabin-voice-voice": {
+  "seconds": 14.679645833333334,
+  "since": "2026-12-26T21:41:00+07:00"
+ },
+ "cabin-languages-voice": {
+  "seconds": 17.079645833333334,
+  "since": "2026-12-26T21:41:00+07:00"
+ },
+ "cabin-private-voice": {
+  "seconds": 16.333333333333332,
+  "since": "2026-12-26T21:41:00+07:00"
+ }
+}
